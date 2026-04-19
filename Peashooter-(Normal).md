@@ -1,0 +1,2 @@
+<img width="359" height="450" alt="peashooter-plants-vs-zombies" src="https://github.com/user-attachments/assets/145592d3-230b-403b-b790-ee812cdb1b97" />
+Peashooter: Health: 1, Type: Shooter, sun player: no, close-range attack: no, long and short range attack: yes, Description: Ahh Freaking Shot Ahh shut Eehh Shut, Not to be confused with: Ice Peashooter and Fire Peashooter (The fire one will be coming soon as the game is in development)

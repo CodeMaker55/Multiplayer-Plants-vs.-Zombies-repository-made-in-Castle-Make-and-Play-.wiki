@@ -1,3 +1,3 @@
 Crazy Dave: He's the main character, he's... just Crazy Dave... the same old Crazy Dave...
-<img width="1000" height="1000
+<img width="1000" height="1050
 " alt="Screenshot_2026-04-19-15-29-42-416_xyz castle" src="https://github.com/user-attachments/assets/828d129e-cc7e-4e6d-9d53-e5fb37430b74" />
